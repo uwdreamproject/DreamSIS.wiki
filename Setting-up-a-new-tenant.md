@@ -18,3 +18,7 @@ If you need to populate sample data:
 ```ruby
 PopulateSampleData.generate_all(10) # change number to define how many random participants to create
 ```
+
+Other configuration needed:
+* Add subdomain to load balancer config
+* Add callback URL to OAuth providers
